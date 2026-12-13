@@ -1,0 +1,11 @@
+Part,Type,Qty,Unit price,Line total,Link,Vendor,Funding,Notes
+"Waveshare RGB LED Matrix Panel, P4 64×32 HUB75",Part,1,29.99,29.99,https://www.amazon.com/dp/B0B2ZC85KN,Waveshare,Grant,"The display: 2,048 RGB LEDs, 256×128 mm"
+"Smoked Grey Acrylic Sheet, 11⅞ × 11⅞ × ⅛ in",Part,1,11.37,11.37,https://www.amazon.com/dp/B00N58O9K6,Amazon,Grant,Front window that hides the panel when off and softens the LEDs
+HANGLIFE M3 Brass Heat-Set Threaded Inserts (100 pcs),Part,1,8.99,8.99,https://www.amazon.com/dp/B0CS6VZYL8,HANGLIFE,Grant,Threaded mounts in the printed case for the panel and PCB
+"Custom ESP32-S3 Controller PCB, assembled (5 boards)",Part,1,35,35,https://jlcpcb.com,JLCPCB,Grant,"ESP32-S3 Wi-Fi board that drives the panel; parts listed in BOM.md. Estimate, replace with JLCPCB quote"
+Shipping - JLCPCB PCB order,Shipping,1,15,15,,JLCPCB,Grant,"Shipping for the PCB order. Estimate, replace with checkout total"
+M3 Hex Socket Screw Kit,Part,1,0,0,,Kadrick,Paying myself,"Already owned; fasten panel, PCB, and case"
+PLA Filament 1.75 mm,Part,1,0,0,,Polymaker,Paying myself,Already owned; prints the case
+USB-C Wall Charger (5 V 3 A),Part,1,0,0,,,Paying myself,Already owned; powers the board and panel
+Bambu Lab P1S 3D Printer,Part,1,0,0,https://us.store.bambulab.com/products/p1s,Bambu Lab,Paying myself,Prints the case
+TOTAL,,,,100.35,,,,
