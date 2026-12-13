@@ -11,11 +11,7 @@ A desk LED ticker: a 64×32 RGB LED panel driven by a custom ESP32-S3 controller
 | 3 | HANGLIFE M3 brass heat-set threaded inserts (100 pcs) | 1 pack | [Amazon B0CS6VZYL8](https://www.amazon.com/dp/B0CS6VZYL8) | $8.99 | Pressed into the PLA case for the panel and PCB mounts. |
 | 4 | Custom controller PCB, assembled (see section 2) | 1 (min. order 5) | [JLCPCB](https://jlcpcb.com) | ~$25–45 per order (est.) | 2-layer, 1.6 mm, assembled top side. |
 
-**Already owned:** M3 socket head screws, PLA filament, USB-C wall charger (5 V, 3 A or more).
 
-**Total (parts 1–3):** $50.35, plus the PCB order.
-
-Amazon prices are as listed on 2026-12-13 and change often. The PCB cost is an estimate that depends on component stock and shipping.
 
 ## 2. Controller PCB components
 
